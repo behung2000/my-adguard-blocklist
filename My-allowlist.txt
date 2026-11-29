@@ -14,3 +14,8 @@
 @@||ppflow.passionpanda.games^
 @@||csp.withgoogle.com^
 @@||ea.com^
+## 29/11/2026 - 6:30
+@@||tnt-ea.com^
+@@||origin.com^
+@@||akamaihd.net^
+@@||akamaized.net^
