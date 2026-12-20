@@ -24,3 +24,16 @@
 ## 04/12/2026 - 8:24
 @@||unity3d.com^
 @@||present-continious.studio^
+## 20/12/2026 - 11:06 - Claude goi y
+@@||googlevideo.com^
+@@||youtube.com^
+@@||ytimg.com^
+@@||googleapis.com^
+@@||gstatic.com^
+@@||facebook.com^
+@@||fbcdn.net^
+@@||fbsbx.com^
+@@||tiktok.com^
+@@||tiktokcdn.com^
+@@||tiktokv.com^
+@@||byteoversea.com^
